@@ -378,6 +378,9 @@ button:hover,.btnstyle:hover{
     margin-bottom: 2rem;
     max-width: 80rem;
 }
+.p2{
+    font-weight: 500 !important;
+}
 .textcontainer a{
     text-decoration: underline;
     text-decoration-color: var(--main-nav-color);
