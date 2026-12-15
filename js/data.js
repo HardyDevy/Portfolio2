@@ -21,8 +21,7 @@ const CapitolHillBlockParty = ['img/projects/merch/CHBP_shirt_FRONT.jpg']
 const DanceWater = ['img/projects/branding/DanceWater/DanceWater Logo 1.jpg','img/projects/branding/DanceWater/DanceWater Logo 2.jpg','img/projects/branding/DanceWater/DanceWater Logo Splash.jpg','img/projects/branding/DanceWater/DanceWater Signature 1.jpg','img/projects/branding/DanceWater/DanceWater Signature 2.jpg']
 const CarolineCarter = ['img/projects/branding/CarolineCarter/Superstar type 2.jpg','img/projects/branding/CarolineCarter/Superstar type 1.jpg']
 const UniwebBranding = ['img/projects/branding/Uniweb/Uniweb Folder Mockup.png','img/projects/branding/Uniweb/UniwebPopOutRoomEblast.jpg','img/projects/branding/Uniweb/UniwebBrochure.png','img/projects/branding/Uniweb/Uniweb SalesMaterials - Open Bay Slim Line_Page_1.jpg','img/projects/branding/Uniweb/Uniweb Updated Emails_Page_1.jpg','img/projects/branding/Uniweb/Uniweb Updated Emails_Page_5.jpg','img/projects/branding/Uniweb/Uniweb-Letterheads.jpg','img/projects/branding/Uniweb/UniwebBannerFORPRINT.jpg','img/projects/branding/Uniweb/UniwebBanner IRL.jpg','img/projects/branding/Uniweb/UniwebTradeshowMagnets1.png','img/projects/branding/Uniweb/UniwebTradeshowMagnets2.png',]
-const UniwebTee = ['img/projects/merch/Uniweb/Uniweb_ApparelMockup - FRONT_Page_2.jpg','img/projects/merch/Uniweb/Uniweb_ApparelMockup - REAR- SELECTED White.jpg','img/projects/merch/Uniweb/Uniweb_ApparelMockup - FRONT_Page_1.jpg','img/projects/merch/Uniweb/Uniweb T-ShirtDesign 14x16 SELECTEDv2 white.png','img/projects/merch/Uniweb/Uniweb T-ShirtDesign 14x16 SELECTEDv2.png']
-// const  = ['']
+const UniwebTee = ['img/projects/merch/Uniweb/Uniweb_ApparelMockup - FRONT_Page_2.png','img/projects/merch/Uniweb/Uniweb_ApparelMockup - REAR- SELECTED White.png','img/projects/merch/Uniweb/Uniweb_ApparelMockup - FRONT_Page_1.png','img/projects/merch/Uniweb/Uniweb T-ShirtDesign 14x16 SELECTEDv2 white.png','img/projects/merch/Uniweb/Uniweb T-ShirtDesign 14x16 SELECTEDv2.png']
 
 
 // Projects
@@ -45,7 +44,7 @@ const posters = [
     ]
 
     const merch = [
-    {"file":'img/projects/merch/Uniweb/Uniweb_ApparelMockup - REAR - SELECTED.jpg',"Description":'<p>T-Shirt design for Uniweb, Inc.</p><p class="p2">Uniweb is an American manufacturer of modular steel shelving, workstations, and store fixtures.</p> <p class="p2"><p class="p2">*This work was created during my time as a Graphic Designer at TOTAL Advertising.</p>',"title":'Uniweb Tees',"imgs":UniwebTee},
+    {"file":'img/projects/merch/Uniweb/Uniweb_ApparelMockup - REAR - SELECTED.png',"Description":'<p>T-Shirt design for Uniweb, Inc.</p><p class="p2">Uniweb is an American manufacturer of modular steel shelving, workstations, and store fixtures.</p> <p class="p2"><p class="p2">*This work was created during my time as a Graphic Designer at TOTAL Advertising.</p>',"title":'Uniweb Tees',"imgs":UniwebTee},
     {"file":'img/projects/merch/SaveMyself/Save Myself Cover - Final.png',"Description":'<p>A commisioned cover piece for singer/songwriter Amanda Chloe\'s new single "Save Myself"</p>',"title":'Amanda Chloe - Save Myself',"imgs":SaveMyself},
     {"file":'img/projects/merch/MidnightKisses/Midnight Kisses_showcase.png',"Description":'<p>A commisioned cover piece for singer/songwriter Amanda Chloe\'s new song "Midnight Kisses"</p>',"title":'Amanda Chloe - Midnight Kisses',"imgs":MidnightKisses},
     {"file":'img/projects/merch/Capstone/capstonethumbnail.jpg',"Description":'<p>In my senior capstone project at Clarkson University, I crafted branding for a fictional record label and three bands.</p><p> I designed logos, business cards, posters, and album covers, before bringing these designs to life in physical form.</p>',"title":'Capstone Records',"imgs":Capstone},
